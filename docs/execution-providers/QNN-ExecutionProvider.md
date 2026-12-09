@@ -9,6 +9,8 @@ redirect_from: /docs/reference/execution-providers/QNN-ExecutionProvider
 # QNN Execution Provider
 {: .no_toc }
 
+> **⚠️ Deprecation Notice:** The built-in QNN Execution Provider (QNN EP versions earlier than 2.0) is deprecated. We strongly recommend using the standalone QNN EP ABI plugin (version 2.0 and later). For installation, configuration, and usage instructions, see the [QNN EP ABI documentation](https://github.com/onnxruntime/onnxruntime-qnn/blob/main/docs/execution_providers/QNN-ExecutionProvider.md).
+
 The QNN Execution Provider for ONNX Runtime enables hardware accelerated execution on Qualcomm chipsets. 
 It uses the Qualcomm AI Engine Direct SDK (QNN SDK) to construct a QNN graph from an ONNX model which can 
 be executed by a supported accelerator backend library.
